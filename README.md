@@ -3,8 +3,7 @@
 <h3 align="center">Electrical Engineering Undergraduate @ NIT Agartala | Aspiring Software Engineer</h3>
 
 <p align="center">
- 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2EE6A6&center=true&vCenter=true&width=550&lines=Building+with+C%2B%2B+%26+JavaScript;Exploring+Full+Stack+Development;Solving+DSA+Problems;Building+Projects+that+Matter;Open+to+SWE+Internship+Opportunities!" alt="Typing SVG" />nodejs expressjs
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2EE6A6&center=true&vCenter=true&width=550&lines=Building+with+C%2B%2B+%26+JavaScript;Exploring+Full+Stack+Development;Solving+DSA+Problems;Building+Projects+that+Matter;Open+to+SWE+Internship+Opportunities!" alt="Typing SVG" />
 </p>
 
 <p align="center">
