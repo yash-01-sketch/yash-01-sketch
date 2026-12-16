@@ -4,7 +4,7 @@
 
 <p align="center">
  
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2EE6A6&center=true&vCenter=true&width=550&lines=Building+with+C%2B%2B+%26+JavaScript;Exploring+Node.js+%26+Express.js;Exploring+Full+Stack+Development;Solving+DSA+Problems;Building+Projects+that+Matter;Open+to+SWE+Internship+Opportunities!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2EE6A6&center=true&vCenter=true&width=550&lines=Building+with+C%2B%2B+%26+JavaScript;Exploring+Full+Stack+Development;Solving+DSA+Problems;Building+Projects+that+Matter;Open+to+SWE+Internship+Opportunities!" alt="Typing SVG" />nodejs expressjs
 </p>
 
 <p align="center">
