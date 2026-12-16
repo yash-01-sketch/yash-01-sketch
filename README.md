@@ -43,7 +43,7 @@
 
 ### 🌐 Web Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,nodejs,express" />
 </p>
 
 ### 🗄️ Database & Tools
