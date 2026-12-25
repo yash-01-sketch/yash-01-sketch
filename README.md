@@ -42,12 +42,12 @@
 
 ### 🌐 Web Development
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,nodejs,express" />
 </p>
 
 ### 🗄️ Database & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,vite,netlify" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,vite,netlify,vercel" />
   <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
 </p>
 
